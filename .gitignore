@@ -1,0 +1,23 @@
+# Environment & local data
+.env
+pgdata/
+.venv/
+venv/
+venv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Jupyter & cache
+*.ipynb_checkpoints/
+*.log
+*.sqlite3
+
+# IDE / OS files
+.DS_Store
+.vscode/
+.idea/
+
+# Backups / dumps
+dump.sql
+*.bak

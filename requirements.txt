@@ -1,0 +1,16 @@
+requests
+beautifulsoup4
+lxml
+psycopg2-binary
+SQLAlchemy
+python-dotenv
+pytz
+python-dateutil
+jupyterlab
+notebook
+ipykernel
+tqdm
+pytest
+black
+pandas
+recipe-scrapers
